@@ -433,7 +433,6 @@ payload:
   - DOMAIN-SUFFIX,daast.digitalbox.ru
   - DOMAIN-SUFFIX,dab.rus-km.ru
   - DOMAIN-SUFFIX,danilidi.ru
-  - DOMAIN-SUFFIX,darkandlight.ru
   - DOMAIN-SUFFIX,data-aae7bdcec6.autoscout24.ru
   - DOMAIN-SUFFIX,data-b7d0b4217b.autoscout24.ru
   - DOMAIN-SUFFIX,data.neosmi.ru
@@ -690,6 +689,8 @@ payload:
   - DOMAIN-SUFFIX,ipgraber.ru
   - DOMAIN-SUFFIX,iplis.ru
   - DOMAIN-SUFFIX,iplogger.ru
+  - DOMAIN-SUFFIX,ipolxw.vgaps.ru
+  - DOMAIN-SUFFIX,iqdcaz.santehnika-online.ru
   - DOMAIN-SUFFIX,iqok.ru
   - DOMAIN-SUFFIX,iryazan.ru
   - DOMAIN-SUFFIX,islamclick.ru
@@ -779,7 +780,6 @@ payload:
   - DOMAIN-SUFFIX,linkwmr.ru
   - DOMAIN-SUFFIX,livesurf.ru
   - DOMAIN-SUFFIX,lk.vectoranalytics.ru
-  - DOMAIN-SUFFIX,load.ss.hardparty.ru
   - DOMAIN-SUFFIX,loadmoney.ru
   - DOMAIN-SUFFIX,loan.aol.msk.su
   - DOMAIN-SUFFIX,log.dzen.ru
@@ -1014,6 +1014,7 @@ payload:
   - DOMAIN-SUFFIX,prbn.ru
   - DOMAIN-SUFFIX,prescription-drugs.shengen.ru
   - DOMAIN-SUFFIX,pressms.ru
+  - DOMAIN-SUFFIX,prhhqo.vintagevoyage.ru
   - DOMAIN-SUFFIX,primechoice.ru
   - DOMAIN-SUFFIX,prkhda.ezakaz.ru
   - DOMAIN-SUFFIX,pro100news.ru
@@ -1110,6 +1111,7 @@ payload:
   - DOMAIN-SUFFIX,rot.spotsniper.ru
   - DOMAIN-SUFFIX,rotaban.ru
   - DOMAIN-SUFFIX,rotateme.ru
+  - DOMAIN-SUFFIX,rott.mazlspqnn.ru
   - DOMAIN-SUFFIX,rtb-media.ru
   - DOMAIN-SUFFIX,rtb.com.ru
   - DOMAIN-SUFFIX,rtb.mts.ru
@@ -1217,6 +1219,8 @@ payload:
   - DOMAIN-SUFFIX,spytrack.tic.ru
   - DOMAIN-SUFFIX,spyware-removers.shengen.ru
   - DOMAIN-SUFFIX,sqcmgr.nils.ru
+  - DOMAIN-SUFFIX,srrkfw.laurastar.ru
+  - DOMAIN-SUFFIX,ss.hardparty.ru
   - DOMAIN-SUFFIX,ss.samolet.ru
   - DOMAIN-SUFFIX,ssc.mtv.ru
   - DOMAIN-SUFFIX,ssp.rutube.ru
@@ -1342,6 +1346,7 @@ payload:
   - DOMAIN-SUFFIX,tizy.ru
   - DOMAIN-SUFFIX,tk.airfrance.ru
   - DOMAIN-SUFFIX,tk.promit.ru
+  - DOMAIN-SUFFIX,tklyfe.esthetic-nails.ru
   - DOMAIN-SUFFIX,tle.ru
   - DOMAIN-SUFFIX,tms.dmp.wi-fi.ru
   - DOMAIN-SUFFIX,tnative.ru
@@ -1382,6 +1387,7 @@ payload:
   - DOMAIN-SUFFIX,tracking.gpm-rtv.ru
   - DOMAIN-SUFFIX,tracking.m.mercedes-benz.ru
   - DOMAIN-SUFFIX,tracking.omron.ru
+  - DOMAIN-SUFFIX,tracking.ssab.ru
   - DOMAIN-SUFFIX,tracking.vbr.ru
   - DOMAIN-SUFFIX,tradedealvip.su
   - DOMAIN-SUFFIX,tradeleads.su
@@ -1397,8 +1403,10 @@ payload:
   - DOMAIN-SUFFIX,ttnet.yandex.com.tr
   - DOMAIN-SUFFIX,tubedot.ru
   - DOMAIN-SUFFIX,turaco.altezzatravel.ru
+  - DOMAIN-SUFFIX,tusawd.orto.su
   - DOMAIN-SUFFIX,twinzo.ru
   - DOMAIN-SUFFIX,tx2.ru
+  - DOMAIN-SUFFIX,tyjspv.bakalavr-magistr.ru
   - DOMAIN-SUFFIX,tyyrcf.ihc.ru
   - DOMAIN-SUFFIX,u7kgr54jr7.ru
   - DOMAIN-SUFFIX,uaas.yandex.ru
@@ -1428,7 +1436,9 @@ payload:
   - DOMAIN-SUFFIX,valium.este.ru
   - DOMAIN-SUFFIX,valium.hut1.ru
   - DOMAIN-SUFFIX,vastroll.ru
+  - DOMAIN-SUFFIX,vcdfve.aroma-butik.ru
   - DOMAIN-SUFFIX,vdrfga.deagoshop.ru
+  - DOMAIN-SUFFIX,vemvcj.linzy.ru
   - DOMAIN-SUFFIX,vertelka.ru
   - DOMAIN-SUFFIX,veutax.atlasformen.ru
   - DOMAIN-SUFFIX,vezetmne.ru
@@ -1464,9 +1474,12 @@ payload:
   - DOMAIN-SUFFIX,vologda-info.ru
   - DOMAIN-SUFFIX,voob.ru
   - DOMAIN-SUFFIX,voronezh136.ru
+  - DOMAIN-SUFFIX,vownfp.vodomotorika.ru
   - DOMAIN-SUFFIX,vst.sibnet.ru
   - DOMAIN-SUFFIX,vtdoska.ru
+  - DOMAIN-SUFFIX,vtvfwz.zvet.ru
   - DOMAIN-SUFFIX,vuryua.ru
+  - DOMAIN-SUFFIX,vybbem.avtovzglyad.ru
   - DOMAIN-SUFFIX,vybbem.mk.ru
   - DOMAIN-SUFFIX,vybbem.womanhit.ru
   - DOMAIN-SUFFIX,vyborexperta.ru
@@ -1529,6 +1542,7 @@ payload:
   - DOMAIN-SUFFIX,www.iskustvenny-intellekt.ru
   - DOMAIN-SUFFIX,www.mir-stalkera.ru
   - DOMAIN-SUFFIX,www.mojwprb.ru
+  - DOMAIN-SUFFIX,www.prbcdn.ru
   - DOMAIN-SUFFIX,www.rbp1.ru
   - DOMAIN-SUFFIX,www.rbp2.ru
   - DOMAIN-SUFFIX,www.rbp3.ru
@@ -1544,7 +1558,9 @@ payload:
   - DOMAIN-SUFFIX,wwwomen.ru
   - DOMAIN-SUFFIX,xanax-store.shengen.ru
   - DOMAIN-SUFFIX,xcec.ru
+  - DOMAIN-SUFFIX,xeeptq.dyatkovo.ru
   - DOMAIN-SUFFIX,xfzcds.netprint.ru
+  - DOMAIN-SUFFIX,xhpypf.meitan.ru
   - DOMAIN-SUFFIX,xjpakmdcfuqe.ru
   - DOMAIN-SUFFIX,xjsefd.materik-m.ru
   - DOMAIN-SUFFIX,xludzt.alfastrah.ru
@@ -1578,6 +1594,7 @@ payload:
   - DOMAIN-SUFFIX,zapbox.ru
   - DOMAIN-SUFFIX,zarabotki.ru
   - DOMAIN-SUFFIX,zbyynuew9g.ru
+  - DOMAIN-SUFFIX,zctsco.russdivan.ru
   - DOMAIN-SUFFIX,zgqgig.skillbox.ru
   - DOMAIN-SUFFIX,zlolhl.3dnews.ru
   - DOMAIN-SUFFIX,zlolhl.anekdot.ru
@@ -1588,6 +1605,9 @@ payload:
   - DOMAIN-SUFFIX,zona1.at.ua
   - DOMAIN-SUFFIX,zorkabiz.ru
   - DOMAIN-SUFFIX,zqwe.ru
+  - DOMAIN-SUFFIX,zqzkam.zu.ru
   - DOMAIN-SUFFIX,zszhfffyd.ru
+  - DOMAIN-SUFFIX,zxvttq.goldapple.ru
   - DOMAIN-SUFFIX,zyban-store.shengen.ru
   - DOMAIN-SUFFIX,zzfsli.tom-tailor.ru
+  - DOMAIN-SUFFIX,zznfip.bork.ru

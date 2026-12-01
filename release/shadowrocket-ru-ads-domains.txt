@@ -432,7 +432,6 @@ DOMAIN-SUFFIX,da.rosrabota.ru
 DOMAIN-SUFFIX,daast.digitalbox.ru
 DOMAIN-SUFFIX,dab.rus-km.ru
 DOMAIN-SUFFIX,danilidi.ru
-DOMAIN-SUFFIX,darkandlight.ru
 DOMAIN-SUFFIX,data-aae7bdcec6.autoscout24.ru
 DOMAIN-SUFFIX,data-b7d0b4217b.autoscout24.ru
 DOMAIN-SUFFIX,data.neosmi.ru
@@ -689,6 +688,8 @@ DOMAIN-SUFFIX,ipgrabber.ru
 DOMAIN-SUFFIX,ipgraber.ru
 DOMAIN-SUFFIX,iplis.ru
 DOMAIN-SUFFIX,iplogger.ru
+DOMAIN-SUFFIX,ipolxw.vgaps.ru
+DOMAIN-SUFFIX,iqdcaz.santehnika-online.ru
 DOMAIN-SUFFIX,iqok.ru
 DOMAIN-SUFFIX,iryazan.ru
 DOMAIN-SUFFIX,islamclick.ru
@@ -778,7 +779,6 @@ DOMAIN-SUFFIX,linkunder.ru
 DOMAIN-SUFFIX,linkwmr.ru
 DOMAIN-SUFFIX,livesurf.ru
 DOMAIN-SUFFIX,lk.vectoranalytics.ru
-DOMAIN-SUFFIX,load.ss.hardparty.ru
 DOMAIN-SUFFIX,loadmoney.ru
 DOMAIN-SUFFIX,loan.aol.msk.su
 DOMAIN-SUFFIX,log.dzen.ru
@@ -1013,6 +1013,7 @@ DOMAIN-SUFFIX,pr.rusmed.ru
 DOMAIN-SUFFIX,prbn.ru
 DOMAIN-SUFFIX,prescription-drugs.shengen.ru
 DOMAIN-SUFFIX,pressms.ru
+DOMAIN-SUFFIX,prhhqo.vintagevoyage.ru
 DOMAIN-SUFFIX,primechoice.ru
 DOMAIN-SUFFIX,prkhda.ezakaz.ru
 DOMAIN-SUFFIX,pro100news.ru
@@ -1109,6 +1110,7 @@ DOMAIN-SUFFIX,rot.rusoul.ru
 DOMAIN-SUFFIX,rot.spotsniper.ru
 DOMAIN-SUFFIX,rotaban.ru
 DOMAIN-SUFFIX,rotateme.ru
+DOMAIN-SUFFIX,rott.mazlspqnn.ru
 DOMAIN-SUFFIX,rtb-media.ru
 DOMAIN-SUFFIX,rtb.com.ru
 DOMAIN-SUFFIX,rtb.mts.ru
@@ -1216,6 +1218,8 @@ DOMAIN-SUFFIX,spylog.ru
 DOMAIN-SUFFIX,spytrack.tic.ru
 DOMAIN-SUFFIX,spyware-removers.shengen.ru
 DOMAIN-SUFFIX,sqcmgr.nils.ru
+DOMAIN-SUFFIX,srrkfw.laurastar.ru
+DOMAIN-SUFFIX,ss.hardparty.ru
 DOMAIN-SUFFIX,ss.samolet.ru
 DOMAIN-SUFFIX,ssc.mtv.ru
 DOMAIN-SUFFIX,ssp.rutube.ru
@@ -1341,6 +1345,7 @@ DOMAIN-SUFFIX,tizeroff.ru
 DOMAIN-SUFFIX,tizy.ru
 DOMAIN-SUFFIX,tk.airfrance.ru
 DOMAIN-SUFFIX,tk.promit.ru
+DOMAIN-SUFFIX,tklyfe.esthetic-nails.ru
 DOMAIN-SUFFIX,tle.ru
 DOMAIN-SUFFIX,tms.dmp.wi-fi.ru
 DOMAIN-SUFFIX,tnative.ru
@@ -1381,6 +1386,7 @@ DOMAIN-SUFFIX,tracker-api.my.com
 DOMAIN-SUFFIX,tracking.gpm-rtv.ru
 DOMAIN-SUFFIX,tracking.m.mercedes-benz.ru
 DOMAIN-SUFFIX,tracking.omron.ru
+DOMAIN-SUFFIX,tracking.ssab.ru
 DOMAIN-SUFFIX,tracking.vbr.ru
 DOMAIN-SUFFIX,tradedealvip.su
 DOMAIN-SUFFIX,tradeleads.su
@@ -1396,8 +1402,10 @@ DOMAIN-SUFFIX,ttarget.ru
 DOMAIN-SUFFIX,ttnet.yandex.com.tr
 DOMAIN-SUFFIX,tubedot.ru
 DOMAIN-SUFFIX,turaco.altezzatravel.ru
+DOMAIN-SUFFIX,tusawd.orto.su
 DOMAIN-SUFFIX,twinzo.ru
 DOMAIN-SUFFIX,tx2.ru
+DOMAIN-SUFFIX,tyjspv.bakalavr-magistr.ru
 DOMAIN-SUFFIX,tyyrcf.ihc.ru
 DOMAIN-SUFFIX,u7kgr54jr7.ru
 DOMAIN-SUFFIX,uaas.yandex.ru
@@ -1427,7 +1435,9 @@ DOMAIN-SUFFIX,utarget.ru
 DOMAIN-SUFFIX,valium.este.ru
 DOMAIN-SUFFIX,valium.hut1.ru
 DOMAIN-SUFFIX,vastroll.ru
+DOMAIN-SUFFIX,vcdfve.aroma-butik.ru
 DOMAIN-SUFFIX,vdrfga.deagoshop.ru
+DOMAIN-SUFFIX,vemvcj.linzy.ru
 DOMAIN-SUFFIX,vertelka.ru
 DOMAIN-SUFFIX,veutax.atlasformen.ru
 DOMAIN-SUFFIX,vezetmne.ru
@@ -1463,9 +1473,12 @@ DOMAIN-SUFFIX,volgograd-info.ru
 DOMAIN-SUFFIX,vologda-info.ru
 DOMAIN-SUFFIX,voob.ru
 DOMAIN-SUFFIX,voronezh136.ru
+DOMAIN-SUFFIX,vownfp.vodomotorika.ru
 DOMAIN-SUFFIX,vst.sibnet.ru
 DOMAIN-SUFFIX,vtdoska.ru
+DOMAIN-SUFFIX,vtvfwz.zvet.ru
 DOMAIN-SUFFIX,vuryua.ru
+DOMAIN-SUFFIX,vybbem.avtovzglyad.ru
 DOMAIN-SUFFIX,vybbem.mk.ru
 DOMAIN-SUFFIX,vybbem.womanhit.ru
 DOMAIN-SUFFIX,vyborexperta.ru
@@ -1528,6 +1541,7 @@ DOMAIN-SUFFIX,www.fasder12.ru
 DOMAIN-SUFFIX,www.iskustvenny-intellekt.ru
 DOMAIN-SUFFIX,www.mir-stalkera.ru
 DOMAIN-SUFFIX,www.mojwprb.ru
+DOMAIN-SUFFIX,www.prbcdn.ru
 DOMAIN-SUFFIX,www.rbp1.ru
 DOMAIN-SUFFIX,www.rbp2.ru
 DOMAIN-SUFFIX,www.rbp3.ru
@@ -1543,7 +1557,9 @@ DOMAIN-SUFFIX,www.xz8.ru
 DOMAIN-SUFFIX,wwwomen.ru
 DOMAIN-SUFFIX,xanax-store.shengen.ru
 DOMAIN-SUFFIX,xcec.ru
+DOMAIN-SUFFIX,xeeptq.dyatkovo.ru
 DOMAIN-SUFFIX,xfzcds.netprint.ru
+DOMAIN-SUFFIX,xhpypf.meitan.ru
 DOMAIN-SUFFIX,xjpakmdcfuqe.ru
 DOMAIN-SUFFIX,xjsefd.materik-m.ru
 DOMAIN-SUFFIX,xludzt.alfastrah.ru
@@ -1577,6 +1593,7 @@ DOMAIN-SUFFIX,zaimlytics.ru
 DOMAIN-SUFFIX,zapbox.ru
 DOMAIN-SUFFIX,zarabotki.ru
 DOMAIN-SUFFIX,zbyynuew9g.ru
+DOMAIN-SUFFIX,zctsco.russdivan.ru
 DOMAIN-SUFFIX,zgqgig.skillbox.ru
 DOMAIN-SUFFIX,zlolhl.3dnews.ru
 DOMAIN-SUFFIX,zlolhl.anekdot.ru
@@ -1587,6 +1604,9 @@ DOMAIN-SUFFIX,zoda.ru
 DOMAIN-SUFFIX,zona1.at.ua
 DOMAIN-SUFFIX,zorkabiz.ru
 DOMAIN-SUFFIX,zqwe.ru
+DOMAIN-SUFFIX,zqzkam.zu.ru
 DOMAIN-SUFFIX,zszhfffyd.ru
+DOMAIN-SUFFIX,zxvttq.goldapple.ru
 DOMAIN-SUFFIX,zyban-store.shengen.ru
 DOMAIN-SUFFIX,zzfsli.tom-tailor.ru
+DOMAIN-SUFFIX,zznfip.bork.ru

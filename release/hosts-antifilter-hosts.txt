@@ -4,6 +4,8 @@
 ::1 1337x.to
 0.0.0.0 4pda.to
 ::1 4pda.to
+0.0.0.0 64.media.tumblr.com
+::1 64.media.tumblr.com
 0.0.0.0 7tv.app
 ::1 7tv.app
 0.0.0.0 ab.chatgpt.com

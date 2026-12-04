@@ -1,9 +1,9 @@
 antifilter_domains=487
-antifilter_ips=11577
-global_ads_domain_rules=208626
+antifilter_ips=12167
+global_ads_domain_rules=208460
 global_ads_full_rules=0
 global_ads_keyword_rules=0
-direct_universe_domains=953
+direct_universe_domains=954
 direct_universe_fulls=224
-ru_ads_domains=1612
+ru_ads_domains=1542
 ru_ads_fulls=0

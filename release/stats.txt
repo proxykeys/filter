@@ -1,5 +1,5 @@
 antifilter_domains=487
-antifilter_ips=13426
+antifilter_ips=13955
 global_ads_domain_rules=209169
 global_ads_full_rules=0
 global_ads_keyword_rules=0

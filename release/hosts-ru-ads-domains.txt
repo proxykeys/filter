@@ -838,6 +838,8 @@
 ::1 cshi.ru
 0.0.0.0 csp.yandex.net
 ::1 csp.yandex.net
+0.0.0.0 cszfsb.uniquefabric.ru
+::1 cszfsb.uniquefabric.ru
 0.0.0.0 cszz.ru
 ::1 cszz.ru
 0.0.0.0 cueohf.forum2x2.ru
@@ -1084,6 +1086,8 @@
 ::1 flygo.ru
 0.0.0.0 flyroll.ru
 ::1 flyroll.ru
+0.0.0.0 fojrdh.4vision.ru
+::1 fojrdh.4vision.ru
 0.0.0.0 forex-broker.hut1.ru
 ::1 forex-broker.hut1.ru
 0.0.0.0 forex-chart.hut1.ru
@@ -2340,12 +2344,8 @@
 ::1 spytrack.tic.ru
 0.0.0.0 spyware-removers.shengen.ru
 ::1 spyware-removers.shengen.ru
-0.0.0.0 sqcmgr.nils.ru
-::1 sqcmgr.nils.ru
 0.0.0.0 srrkfw.laurastar.ru
 ::1 srrkfw.laurastar.ru
-0.0.0.0 ss.hardparty.ru
-::1 ss.hardparty.ru
 0.0.0.0 ss.samolet.ru
 ::1 ss.samolet.ru
 0.0.0.0 ssc.mtv.ru

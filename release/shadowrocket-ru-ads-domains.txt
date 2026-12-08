@@ -418,6 +418,7 @@ DOMAIN-SUFFIX,cs.ifedata.ru
 DOMAIN-SUFFIX,cs44.pikabu.ru
 DOMAIN-SUFFIX,cshi.ru
 DOMAIN-SUFFIX,csp.yandex.net
+DOMAIN-SUFFIX,cszfsb.uniquefabric.ru
 DOMAIN-SUFFIX,cszz.ru
 DOMAIN-SUFFIX,cueohf.forum2x2.ru
 DOMAIN-SUFFIX,culturaltracking.ru
@@ -541,6 +542,7 @@ DOMAIN-SUFFIX,flapoint.ru
 DOMAIN-SUFFIX,flowers.moex.com
 DOMAIN-SUFFIX,flygo.ru
 DOMAIN-SUFFIX,flyroll.ru
+DOMAIN-SUFFIX,fojrdh.4vision.ru
 DOMAIN-SUFFIX,forex-broker.hut1.ru
 DOMAIN-SUFFIX,forex-chart.hut1.ru
 DOMAIN-SUFFIX,forex-market.hut1.ru
@@ -1169,9 +1171,7 @@ DOMAIN-SUFFIX,sputnik1.ru
 DOMAIN-SUFFIX,spylog.ru
 DOMAIN-SUFFIX,spytrack.tic.ru
 DOMAIN-SUFFIX,spyware-removers.shengen.ru
-DOMAIN-SUFFIX,sqcmgr.nils.ru
 DOMAIN-SUFFIX,srrkfw.laurastar.ru
-DOMAIN-SUFFIX,ss.hardparty.ru
 DOMAIN-SUFFIX,ss.samolet.ru
 DOMAIN-SUFFIX,ssc.mtv.ru
 DOMAIN-SUFFIX,ssp.rutube.ru

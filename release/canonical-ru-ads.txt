@@ -418,6 +418,7 @@ domain:cs.ifedata.ru
 domain:cs44.pikabu.ru
 domain:cshi.ru
 domain:csp.yandex.net
+domain:cszfsb.uniquefabric.ru
 domain:cszz.ru
 domain:cueohf.forum2x2.ru
 domain:culturaltracking.ru
@@ -541,6 +542,7 @@ domain:flapoint.ru
 domain:flowers.moex.com
 domain:flygo.ru
 domain:flyroll.ru
+domain:fojrdh.4vision.ru
 domain:forex-broker.hut1.ru
 domain:forex-chart.hut1.ru
 domain:forex-market.hut1.ru
@@ -1169,9 +1171,7 @@ domain:sputnik1.ru
 domain:spylog.ru
 domain:spytrack.tic.ru
 domain:spyware-removers.shengen.ru
-domain:sqcmgr.nils.ru
 domain:srrkfw.laurastar.ru
-domain:ss.hardparty.ru
 domain:ss.samolet.ru
 domain:ssc.mtv.ru
 domain:ssp.rutube.ru

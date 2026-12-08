@@ -1,6 +1,6 @@
 antifilter_domains=487
-antifilter_ips=14416
-global_ads_domain_rules=209513
+antifilter_ips=14152
+global_ads_domain_rules=210950
 global_ads_full_rules=0
 global_ads_keyword_rules=0
 direct_universe_domains=954

@@ -39,6 +39,7 @@ payload:
   - DOMAIN-SUFFIX,a.mt.ru
   - DOMAIN-SUFFIX,a.mts.ru
   - DOMAIN-SUFFIX,a.rb-ya.ru
+  - DOMAIN-SUFFIX,a.resr.ru
   - DOMAIN-SUFFIX,a.ria.ru
   - DOMAIN-SUFFIX,a.rutube.ru
   - DOMAIN-SUFFIX,a.sdska.ru
@@ -202,12 +203,15 @@ payload:
   - DOMAIN-SUFFIX,analytics.e1.ru
   - DOMAIN-SUFFIX,analytics.electro-com.ru
   - DOMAIN-SUFFIX,analytics.fontanka.ru
+  - DOMAIN-SUFFIX,analytics.kurers.ru
   - DOMAIN-SUFFIX,analytics.marquiz.ru
   - DOMAIN-SUFFIX,analytics.metro-cc.ru
   - DOMAIN-SUFFIX,analytics.mobile.yandex.net
   - DOMAIN-SUFFIX,analytics.move.ru
   - DOMAIN-SUFFIX,analytics.msk1.ru
   - DOMAIN-SUFFIX,analytics.ngs55.ru
+  - DOMAIN-SUFFIX,analytics.paranote.ru
+  - DOMAIN-SUFFIX,analytics.rosypt.ru
   - DOMAIN-SUFFIX,analytics.rotapost.ru
   - DOMAIN-SUFFIX,analytics.saminformburo.ru
   - DOMAIN-SUFFIX,analytics.sberhealth.ru
@@ -617,7 +621,6 @@ payload:
   - DOMAIN-SUFFIX,hdtracker.ru
   - DOMAIN-SUFFIX,hffttk.sandro-paris.ru
   - DOMAIN-SUFFIX,hhulzh.tapada.ru
-  - DOMAIN-SUFFIX,hikvar.ru
   - DOMAIN-SUFFIX,hit-star.ru
   - DOMAIN-SUFFIX,hitlist.ru
   - DOMAIN-SUFFIX,hitmeter.ru
@@ -826,6 +829,7 @@ payload:
   - DOMAIN-SUFFIX,megaopen.ru
   - DOMAIN-SUFFIX,mesotherapy.jino-net.ru
   - DOMAIN-SUFFIX,mestkom.ru
+  - DOMAIN-SUFFIX,metrics.21-school.ru
   - DOMAIN-SUFFIX,metrics.americanairlines.com.ru
   - DOMAIN-SUFFIX,metrics.animagazin.ru
   - DOMAIN-SUFFIX,metrics.aviasales.ru
@@ -862,7 +866,6 @@ payload:
   - DOMAIN-SUFFIX,multimedia-projector.katrina.ru
   - DOMAIN-SUFFIX,multonly.ru
   - DOMAIN-SUFFIX,musiccounter.ru
-  - DOMAIN-SUFFIX,mxxaoa.vstroyka-solo.ru
   - DOMAIN-SUFFIX,my-adv.ru
   - DOMAIN-SUFFIX,my-img.ru
   - DOMAIN-SUFFIX,my.rb2psh.ru
@@ -1189,6 +1192,7 @@ payload:
   - DOMAIN-SUFFIX,stat.gc.my.games
   - DOMAIN-SUFFIX,stat.ntv.ru
   - DOMAIN-SUFFIX,stat.okko.tv
+  - DOMAIN-SUFFIX,stat.pravokey.ru
   - DOMAIN-SUFFIX,stat.radar.imgsmail.ru
   - DOMAIN-SUFFIX,stat.rare.ru
   - DOMAIN-SUFFIX,stat.rum.cdnvideo.ru
@@ -1214,9 +1218,12 @@ payload:
   - DOMAIN-SUFFIX,stats.ifknow.ru
   - DOMAIN-SUFFIX,stats.kod.ru
   - DOMAIN-SUFFIX,stats.kodovyy-tsekh.ru
+  - DOMAIN-SUFFIX,stats.librarius-omnis.ru
   - DOMAIN-SUFFIX,stats.lptracker.ru
   - DOMAIN-SUFFIX,stats.mos.ru
+  - DOMAIN-SUFFIX,stats.oneoftwo.ru
   - DOMAIN-SUFFIX,stats.otbivnoe.ru
+  - DOMAIN-SUFFIX,stats.parafilms.ru
   - DOMAIN-SUFFIX,stats.rustore.ru
   - DOMAIN-SUFFIX,stats.svk.su
   - DOMAIN-SUFFIX,stats.techrenewal.ru
@@ -1245,7 +1252,6 @@ payload:
   - DOMAIN-SUFFIX,swqleb.adidas.ru
   - DOMAIN-SUFFIX,sync.opendsp.ru
   - DOMAIN-SUFFIX,sys.refocus.ru
-  - DOMAIN-SUFFIX,t.antalis.ru
   - DOMAIN-SUFFIX,t.sports.ru
   - DOMAIN-SUFFIX,t.sur.new.gorodkirov.ru
   - DOMAIN-SUFFIX,tag.datariver.ru
@@ -1488,7 +1494,6 @@ payload:
   - DOMAIN-SUFFIX,www.rlrt.ru
   - DOMAIN-SUFFIX,www.videostan.ru
   - DOMAIN-SUFFIX,www.xbn.ru
-  - DOMAIN-SUFFIX,www.xz8.ru
   - DOMAIN-SUFFIX,wwwomen.ru
   - DOMAIN-SUFFIX,xanax-store.shengen.ru
   - DOMAIN-SUFFIX,xcec.ru

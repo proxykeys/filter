@@ -38,6 +38,7 @@ domain:a.kupibilet.ru
 domain:a.mt.ru
 domain:a.mts.ru
 domain:a.rb-ya.ru
+domain:a.resr.ru
 domain:a.ria.ru
 domain:a.rutube.ru
 domain:a.sdska.ru
@@ -201,12 +202,15 @@ domain:analytics.dns-shop.ru
 domain:analytics.e1.ru
 domain:analytics.electro-com.ru
 domain:analytics.fontanka.ru
+domain:analytics.kurers.ru
 domain:analytics.marquiz.ru
 domain:analytics.metro-cc.ru
 domain:analytics.mobile.yandex.net
 domain:analytics.move.ru
 domain:analytics.msk1.ru
 domain:analytics.ngs55.ru
+domain:analytics.paranote.ru
+domain:analytics.rosypt.ru
 domain:analytics.rotapost.ru
 domain:analytics.saminformburo.ru
 domain:analytics.sberhealth.ru
@@ -616,7 +620,6 @@ domain:hc.uralweb.ru
 domain:hdtracker.ru
 domain:hffttk.sandro-paris.ru
 domain:hhulzh.tapada.ru
-domain:hikvar.ru
 domain:hit-star.ru
 domain:hitlist.ru
 domain:hitmeter.ru
@@ -825,6 +828,7 @@ domain:meendo.ru
 domain:megaopen.ru
 domain:mesotherapy.jino-net.ru
 domain:mestkom.ru
+domain:metrics.21-school.ru
 domain:metrics.americanairlines.com.ru
 domain:metrics.animagazin.ru
 domain:metrics.aviasales.ru
@@ -861,7 +865,6 @@ domain:mtpwie.garagetools.ru
 domain:multimedia-projector.katrina.ru
 domain:multonly.ru
 domain:musiccounter.ru
-domain:mxxaoa.vstroyka-solo.ru
 domain:my-adv.ru
 domain:my-img.ru
 domain:my.rb2psh.ru
@@ -1188,6 +1191,7 @@ domain:stat.5-tv.ru
 domain:stat.gc.my.games
 domain:stat.ntv.ru
 domain:stat.okko.tv
+domain:stat.pravokey.ru
 domain:stat.radar.imgsmail.ru
 domain:stat.rare.ru
 domain:stat.rum.cdnvideo.ru
@@ -1213,9 +1217,12 @@ domain:stats.getleadq.ru
 domain:stats.ifknow.ru
 domain:stats.kod.ru
 domain:stats.kodovyy-tsekh.ru
+domain:stats.librarius-omnis.ru
 domain:stats.lptracker.ru
 domain:stats.mos.ru
+domain:stats.oneoftwo.ru
 domain:stats.otbivnoe.ru
+domain:stats.parafilms.ru
 domain:stats.rustore.ru
 domain:stats.svk.su
 domain:stats.techrenewal.ru
@@ -1244,7 +1251,6 @@ domain:swkism.moon-trade.ru
 domain:swqleb.adidas.ru
 domain:sync.opendsp.ru
 domain:sys.refocus.ru
-domain:t.antalis.ru
 domain:t.sports.ru
 domain:t.sur.new.gorodkirov.ru
 domain:tag.datariver.ru
@@ -1487,7 +1493,6 @@ domain:www.realbi5.ru
 domain:www.rlrt.ru
 domain:www.videostan.ru
 domain:www.xbn.ru
-domain:www.xz8.ru
 domain:wwwomen.ru
 domain:xanax-store.shengen.ru
 domain:xcec.ru

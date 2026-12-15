@@ -78,6 +78,8 @@
 ::1 a.mts.ru
 0.0.0.0 a.rb-ya.ru
 ::1 a.rb-ya.ru
+0.0.0.0 a.resr.ru
+::1 a.resr.ru
 0.0.0.0 a.ria.ru
 ::1 a.ria.ru
 0.0.0.0 a.rutube.ru
@@ -404,6 +406,8 @@
 ::1 analytics.electro-com.ru
 0.0.0.0 analytics.fontanka.ru
 ::1 analytics.fontanka.ru
+0.0.0.0 analytics.kurers.ru
+::1 analytics.kurers.ru
 0.0.0.0 analytics.marquiz.ru
 ::1 analytics.marquiz.ru
 0.0.0.0 analytics.metro-cc.ru
@@ -416,6 +420,10 @@
 ::1 analytics.msk1.ru
 0.0.0.0 analytics.ngs55.ru
 ::1 analytics.ngs55.ru
+0.0.0.0 analytics.paranote.ru
+::1 analytics.paranote.ru
+0.0.0.0 analytics.rosypt.ru
+::1 analytics.rosypt.ru
 0.0.0.0 analytics.rotapost.ru
 ::1 analytics.rotapost.ru
 0.0.0.0 analytics.saminformburo.ru
@@ -1234,8 +1242,6 @@
 ::1 hffttk.sandro-paris.ru
 0.0.0.0 hhulzh.tapada.ru
 ::1 hhulzh.tapada.ru
-0.0.0.0 hikvar.ru
-::1 hikvar.ru
 0.0.0.0 hit-star.ru
 ::1 hit-star.ru
 0.0.0.0 hitlist.ru
@@ -1652,6 +1658,8 @@
 ::1 mesotherapy.jino-net.ru
 0.0.0.0 mestkom.ru
 ::1 mestkom.ru
+0.0.0.0 metrics.21-school.ru
+::1 metrics.21-school.ru
 0.0.0.0 metrics.americanairlines.com.ru
 ::1 metrics.americanairlines.com.ru
 0.0.0.0 metrics.animagazin.ru
@@ -1724,8 +1732,6 @@
 ::1 multonly.ru
 0.0.0.0 musiccounter.ru
 ::1 musiccounter.ru
-0.0.0.0 mxxaoa.vstroyka-solo.ru
-::1 mxxaoa.vstroyka-solo.ru
 0.0.0.0 my-adv.ru
 ::1 my-adv.ru
 0.0.0.0 my-img.ru
@@ -2378,6 +2384,8 @@
 ::1 stat.ntv.ru
 0.0.0.0 stat.okko.tv
 ::1 stat.okko.tv
+0.0.0.0 stat.pravokey.ru
+::1 stat.pravokey.ru
 0.0.0.0 stat.radar.imgsmail.ru
 ::1 stat.radar.imgsmail.ru
 0.0.0.0 stat.rare.ru
@@ -2428,12 +2436,18 @@
 ::1 stats.kod.ru
 0.0.0.0 stats.kodovyy-tsekh.ru
 ::1 stats.kodovyy-tsekh.ru
+0.0.0.0 stats.librarius-omnis.ru
+::1 stats.librarius-omnis.ru
 0.0.0.0 stats.lptracker.ru
 ::1 stats.lptracker.ru
 0.0.0.0 stats.mos.ru
 ::1 stats.mos.ru
+0.0.0.0 stats.oneoftwo.ru
+::1 stats.oneoftwo.ru
 0.0.0.0 stats.otbivnoe.ru
 ::1 stats.otbivnoe.ru
+0.0.0.0 stats.parafilms.ru
+::1 stats.parafilms.ru
 0.0.0.0 stats.rustore.ru
 ::1 stats.rustore.ru
 0.0.0.0 stats.svk.su
@@ -2490,8 +2504,6 @@
 ::1 sync.opendsp.ru
 0.0.0.0 sys.refocus.ru
 ::1 sys.refocus.ru
-0.0.0.0 t.antalis.ru
-::1 t.antalis.ru
 0.0.0.0 t.sports.ru
 ::1 t.sports.ru
 0.0.0.0 t.sur.new.gorodkirov.ru
@@ -2976,8 +2988,6 @@
 ::1 www.videostan.ru
 0.0.0.0 www.xbn.ru
 ::1 www.xbn.ru
-0.0.0.0 www.xz8.ru
-::1 www.xz8.ru
 0.0.0.0 wwwomen.ru
 ::1 wwwomen.ru
 0.0.0.0 xanax-store.shengen.ru

@@ -38,6 +38,7 @@ domain:adygtelecom.com
 domain:ahilesva.info
 domain:alefbank.com
 domain:alfa.me
+domain:alfabank.sale
 domain:alfabank.st
 domain:algoritmika.org
 domain:alt-ad.mail.ru:@ads
@@ -182,6 +183,8 @@ domain:eadaily.info
 domain:eadaily.net
 domain:eadaily.org
 domain:eaptechka.online
+domain:edna.id
+domain:edna.io
 domain:edu22.info
 domain:eligens.cl
 domain:eligens.com.br
@@ -389,6 +392,7 @@ domain:koronapay.com
 domain:koshelek.app
 domain:ktalk.host
 domain:ktech.team
+domain:kvantora.ai
 domain:lenta.com
 domain:lenta.tech
 domain:lexgarant.com
@@ -710,16 +714,19 @@ domain:tildacdn.com
 domain:tildacdn.net
 domain:timeweb.cloud
 domain:timeweb.com
+domain:timeweb.org
 domain:timeweb.tech
 domain:timewebcloud.kz
 domain:tinkoff-group.com
 domain:tinkoff.ai
 domain:tinkoffmobile.com
 domain:tips.tips
+domain:tiwi.pro
 domain:tochka-tech.com
 domain:tochka.com
 domain:tok.media
 domain:tokenator.top
+domain:tomyo.app
 domain:top-fwz1.mail.ru:@ads
 domain:trace-flow.ru:@ads
 domain:tracker-api.my.com:@ads
@@ -727,6 +734,7 @@ domain:tracker.my.com:@ads
 domain:trbcdn.net
 domain:turbopages.org
 domain:tvoyodbo.online
+domain:twc1.net
 domain:ubs.com
 domain:ucoz.ae
 domain:ucoz.club
@@ -1087,7 +1095,6 @@ full:mc.yango.com:@ads,@telemetry
 full:mdr.ksn.kaspersky-labs.com:@cn
 full:metrics.21-school.ru:@ads,@telemetry
 full:metrika.kontur.ru:@ads,@telemetry
-full:mvideo.edna.io
 full:new-adv.ozon.ru:@ads
 full:p00.upd.kaspersky.com:@cn
 full:p01.upd.kaspersky.com:@cn

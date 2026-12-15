@@ -38,6 +38,7 @@ a.kupibilet.ru
 a.mt.ru
 a.mts.ru
 a.rb-ya.ru
+a.resr.ru
 a.ria.ru
 a.rutube.ru
 a.sdska.ru
@@ -201,12 +202,15 @@ analytics.dns-shop.ru
 analytics.e1.ru
 analytics.electro-com.ru
 analytics.fontanka.ru
+analytics.kurers.ru
 analytics.marquiz.ru
 analytics.metro-cc.ru
 analytics.mobile.yandex.net
 analytics.move.ru
 analytics.msk1.ru
 analytics.ngs55.ru
+analytics.paranote.ru
+analytics.rosypt.ru
 analytics.rotapost.ru
 analytics.saminformburo.ru
 analytics.sberhealth.ru
@@ -616,7 +620,6 @@ hc.uralweb.ru
 hdtracker.ru
 hffttk.sandro-paris.ru
 hhulzh.tapada.ru
-hikvar.ru
 hit-star.ru
 hitlist.ru
 hitmeter.ru
@@ -825,6 +828,7 @@ meendo.ru
 megaopen.ru
 mesotherapy.jino-net.ru
 mestkom.ru
+metrics.21-school.ru
 metrics.americanairlines.com.ru
 metrics.animagazin.ru
 metrics.aviasales.ru
@@ -861,7 +865,6 @@ mtpwie.garagetools.ru
 multimedia-projector.katrina.ru
 multonly.ru
 musiccounter.ru
-mxxaoa.vstroyka-solo.ru
 my-adv.ru
 my-img.ru
 my.rb2psh.ru
@@ -1188,6 +1191,7 @@ stat.5-tv.ru
 stat.gc.my.games
 stat.ntv.ru
 stat.okko.tv
+stat.pravokey.ru
 stat.radar.imgsmail.ru
 stat.rare.ru
 stat.rum.cdnvideo.ru
@@ -1213,9 +1217,12 @@ stats.getleadq.ru
 stats.ifknow.ru
 stats.kod.ru
 stats.kodovyy-tsekh.ru
+stats.librarius-omnis.ru
 stats.lptracker.ru
 stats.mos.ru
+stats.oneoftwo.ru
 stats.otbivnoe.ru
+stats.parafilms.ru
 stats.rustore.ru
 stats.svk.su
 stats.techrenewal.ru
@@ -1244,7 +1251,6 @@ swkism.moon-trade.ru
 swqleb.adidas.ru
 sync.opendsp.ru
 sys.refocus.ru
-t.antalis.ru
 t.sports.ru
 t.sur.new.gorodkirov.ru
 tag.datariver.ru
@@ -1487,7 +1493,6 @@ www.realbi5.ru
 www.rlrt.ru
 www.videostan.ru
 www.xbn.ru
-www.xz8.ru
 wwwomen.ru
 xanax-store.shengen.ru
 xcec.ru

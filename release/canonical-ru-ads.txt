@@ -562,6 +562,7 @@ domain:freeexchange.ru
 domain:fromru.su
 domain:fufoir.aif.ru
 domain:fuse.ubs.com
+domain:g4blin.ru
 domain:galaxymeet.ru
 domain:gamelights.ru
 domain:gamesims.ru
@@ -1064,6 +1065,7 @@ domain:risale.ru
 domain:riverlead.ru
 domain:rle.ru
 domain:rmbn.ru
+domain:rmetrics.ru
 domain:rnybul.gismeteo.ru
 domain:rollad.ru
 domain:rorer.ru

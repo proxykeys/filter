@@ -563,6 +563,7 @@ payload:
   - DOMAIN-SUFFIX,fromru.su
   - DOMAIN-SUFFIX,fufoir.aif.ru
   - DOMAIN-SUFFIX,fuse.ubs.com
+  - DOMAIN-SUFFIX,g4blin.ru
   - DOMAIN-SUFFIX,galaxymeet.ru
   - DOMAIN-SUFFIX,gamelights.ru
   - DOMAIN-SUFFIX,gamesims.ru
@@ -1065,6 +1066,7 @@ payload:
   - DOMAIN-SUFFIX,riverlead.ru
   - DOMAIN-SUFFIX,rle.ru
   - DOMAIN-SUFFIX,rmbn.ru
+  - DOMAIN-SUFFIX,rmetrics.ru
   - DOMAIN-SUFFIX,rnybul.gismeteo.ru
   - DOMAIN-SUFFIX,rollad.ru
   - DOMAIN-SUFFIX,rorer.ru

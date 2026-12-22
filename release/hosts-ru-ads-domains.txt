@@ -1126,6 +1126,8 @@
 ::1 fufoir.aif.ru
 0.0.0.0 fuse.ubs.com
 ::1 fuse.ubs.com
+0.0.0.0 g4blin.ru
+::1 g4blin.ru
 0.0.0.0 galaxymeet.ru
 ::1 galaxymeet.ru
 0.0.0.0 gamelights.ru
@@ -2130,6 +2132,8 @@
 ::1 rle.ru
 0.0.0.0 rmbn.ru
 ::1 rmbn.ru
+0.0.0.0 rmetrics.ru
+::1 rmetrics.ru
 0.0.0.0 rnybul.gismeteo.ru
 ::1 rnybul.gismeteo.ru
 0.0.0.0 rollad.ru

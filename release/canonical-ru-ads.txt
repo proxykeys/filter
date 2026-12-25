@@ -445,6 +445,7 @@ domain:datamind.ru
 domain:dbex-tracker-v2.driveback.ru
 domain:dct.mango-office.ru
 domain:debt.shengen.ru
+domain:deepads.ru
 domain:deeppquiz.ru
 domain:delta.mediafort.ru
 domain:dessly.ru
@@ -1346,6 +1347,7 @@ domain:traffbiz.ru
 domain:trafficcost.ru
 domain:trafka.ru
 domain:trigub.ru
+domain:trk.appleads.ru
 domain:trkleads.ru
 domain:tsr.zlatoff.ru
 domain:tt.ubs.com

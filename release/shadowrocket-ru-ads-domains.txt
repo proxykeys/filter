@@ -445,6 +445,7 @@ DOMAIN-SUFFIX,datamind.ru
 DOMAIN-SUFFIX,dbex-tracker-v2.driveback.ru
 DOMAIN-SUFFIX,dct.mango-office.ru
 DOMAIN-SUFFIX,debt.shengen.ru
+DOMAIN-SUFFIX,deepads.ru
 DOMAIN-SUFFIX,deeppquiz.ru
 DOMAIN-SUFFIX,delta.mediafort.ru
 DOMAIN-SUFFIX,dessly.ru
@@ -1346,6 +1347,7 @@ DOMAIN-SUFFIX,traffbiz.ru
 DOMAIN-SUFFIX,trafficcost.ru
 DOMAIN-SUFFIX,trafka.ru
 DOMAIN-SUFFIX,trigub.ru
+DOMAIN-SUFFIX,trk.appleads.ru
 DOMAIN-SUFFIX,trkleads.ru
 DOMAIN-SUFFIX,tsr.zlatoff.ru
 DOMAIN-SUFFIX,tt.ubs.com

@@ -886,6 +886,8 @@ domain:xn--p1acf
 domain:xn--p1ai
 domain:ya.cc
 domain:yadi.sk
+domain:yadro.com
+domain:yadro.ru:@telemetry
 domain:yads.tech
 domain:yads.tech:@ads
 domain:yandex

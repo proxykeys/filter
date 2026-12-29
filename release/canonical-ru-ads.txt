@@ -40,6 +40,7 @@ domain:a.mts.ru
 domain:a.rb-ya.ru
 domain:a.resr.ru
 domain:a.ria.ru
+domain:a.ridd.ru
 domain:a.rutube.ru
 domain:a.sdska.ru
 domain:a.ucoz.net
@@ -48,6 +49,7 @@ domain:a.wb.ru
 domain:a24help.ru
 domain:aan8bq.ru
 domain:abeets.ru
+domain:ablbva.ilovemum.ru
 domain:abs.firstvds.ru
 domain:abt.s3.yandex.net
 domain:ac.avito.ru
@@ -140,6 +142,7 @@ domain:adspyglass.8qw.ru
 domain:adstock.ru
 domain:adstreamer.ru
 domain:adsyst.ru
+domain:adtarget.fcbarcelona.com.ru
 domain:adtec.ru
 domain:adtech-digital.ru
 domain:adult.shengen.ru
@@ -174,6 +177,7 @@ domain:agro.net.ru
 domain:ahaclub.ru
 domain:airlead.ru
 domain:ajlnty.vipavenue.ru
+domain:ajltal.k-n-d.ru
 domain:akabo.ru
 domain:alfainternet.su
 domain:alfatarget.ru
@@ -236,6 +240,7 @@ domain:aqouep.aquaphor.ru
 domain:asing.ru
 domain:ask-gps.ru
 domain:asttoxa.ru
+domain:atdxzp.laromat.ru
 domain:ateveq.street-beat.ru
 domain:atomictrivia.ru
 domain:atxslk.galamart.ru
@@ -250,6 +255,7 @@ domain:axacqy.henderson.ru
 domain:axkcmb.mosigra.ru
 domain:aydtkb.pikabu.ru
 domain:aztwwe.satom.ru
+domain:azxaxh.eleven.ru
 domain:b.1istochnik.ru
 domain:b.ddestiny.ru
 domain:b.doloaqywbvq.ru
@@ -444,6 +450,7 @@ domain:datacollector-drru.dt.dbankcloud.ru
 domain:datamind.ru
 domain:dbex-tracker-v2.driveback.ru
 domain:dct.mango-office.ru
+domain:ddxfoi.kotofoto.ru
 domain:debt.shengen.ru
 domain:deepads.ru
 domain:deeppquiz.ru
@@ -465,6 +472,7 @@ domain:directadvert.ru
 domain:directcrm.ru
 domain:directrix.ru
 domain:disorderstatus.ru
+domain:dlpjgh.techport.ru
 domain:dmp.vihub.ru
 domain:dnrobx.maskshop.ru
 domain:doortrade.ru
@@ -477,6 +485,7 @@ domain:drvive.lamoda.ru
 domain:dsp.groupminteraction.ru
 domain:dumedia.ru
 domain:duyxvw.finntrail.ru
+domain:dvvmvz.tut-prosto.ru
 domain:dxizep.liniilubvi.ru
 domain:e-dot.hut1.ru
 domain:e-hosting.hut1.ru
@@ -492,6 +501,7 @@ domain:edfyqv.x-moda.ru
 domain:edirect.efind.ru
 domain:effad.ru
 domain:efhcel.erborian.ru
+domain:efwddc.lifemebel.ru
 domain:egg.afisha.ru
 domain:egvtnv.spellsmell.ru
 domain:eiydgc.12storeez.ru
@@ -523,6 +533,7 @@ domain:events.plus.yandex.net
 domain:eventstream.dodopizza.com
 domain:eventtrace.ru
 domain:evroteplo.ru
+domain:evt.uchi.ru
 domain:ewfrnd.stockmann.ru
 domain:exaccess.ru
 domain:exad.smi2.ru
@@ -530,10 +541,12 @@ domain:exnsar.raiton.ru
 domain:external-promo-metrics.yandex.net
 domain:extmaps-api.yandex.net
 domain:extrablocks.ru
+domain:eyreki.part-auto.ru
 domain:ezstat.ru
 domain:fairlink.ru
 domain:fast2load.ru
 domain:faststart.ru
+domain:fbvbyi.abekker.ru
 domain:ff.astv.ru
 domain:fft.delovoemesto.ru
 domain:ffzffn.satra.ru
@@ -674,6 +687,7 @@ domain:invest-pool.ru
 domain:inwtef.hobbygames.ru
 domain:iobpzo.m-r-c.ru
 domain:ip.up66.ru
+domain:ipdswg.go-to-sport.ru
 domain:ipgold.ru
 domain:ipgrabber.ru
 domain:ipgraber.ru
@@ -707,8 +721,10 @@ domain:jvs.price.ru
 domain:jwmhqs.fsk.ru
 domain:jwnloc.pharmacosmetica.ru
 domain:jxreqj.agentprovocateur.ru
+domain:jznits.igrotime.ru
 domain:k.laredoute.ru
 domain:k50.ru
+domain:kaafri.tehnostudio.ru
 domain:kadam.ru
 domain:kapitalrus.ru
 domain:kavanga.ru
@@ -750,6 +766,7 @@ domain:lenta.sparrow.ru
 domain:lenty.ru
 domain:letysheeps.ru
 domain:levelpay.ru
+domain:lflbey.gate31.ru
 domain:lgylib.dg-home.ru
 domain:liex.ru
 domain:lifchnger.ru.com
@@ -836,6 +853,7 @@ domain:metrics.animagazin.ru
 domain:metrics.aviasales.ru
 domain:metrics.prom.third-party-app.sberdevices.ru
 domain:metrics.selectel.ru
+domain:metrics.vetmedin.ru
 domain:metrics.viqeo.tv
 domain:metricus.artlebedev.ru
 domain:metrika.kontur.ru
@@ -893,6 +911,7 @@ domain:netlog.ru
 domain:neviju.netmonet.co
 domain:newms-shop.su
 domain:news.mirtesen.ru
+domain:news.smi2.ru
 domain:newton1.ru
 domain:nextel-ringtone.spb.su
 domain:nfhisz.mirmagnitov.ru
@@ -935,6 +954,8 @@ domain:oriondigital.ru
 domain:otclick-adv.ru
 domain:out.pladform.ru
 domain:owebmoney.ru
+domain:owhvte.alltime.ru
+domain:oxaxks.europlan.ru
 domain:p.altergeo.ru
 domain:p.food.ru
 domain:p.netork.ru
@@ -1037,7 +1058,6 @@ domain:rate.ru
 domain:rb.rfn.ru
 domain:rb.sport-express.ru
 domain:rb.umspecrek.ru
-domain:rbig.pcyk.ru
 domain:rbm.tbmods.ru
 domain:rcmjs.rambler.ru
 domain:rcounter.rambler.ru
@@ -1108,6 +1128,7 @@ domain:sb-money.ru
 domain:sbermarketing.ru
 domain:sc.mtv.ru
 domain:sc.nickelodeon.ru
+domain:sc.paramountcomedy.ru
 domain:scafer.ru
 domain:sceno.ru
 domain:scnt.rambler.ru
@@ -1180,6 +1201,7 @@ domain:spyware-removers.shengen.ru
 domain:srrkfw.laurastar.ru
 domain:ss.samolet.ru
 domain:ssc.mtv.ru
+domain:ssc.nickelodeon.ru
 domain:ssp.rutube.ru
 domain:st.film.ru
 domain:st.top100.ru
@@ -1421,6 +1443,7 @@ domain:volgograd-info.ru
 domain:vologda-info.ru
 domain:voob.ru
 domain:vownfp.vodomotorika.ru
+domain:vsexshop.ru
 domain:vst.sibnet.ru
 domain:vtdoska.ru
 domain:vtvfwz.zvet.ru
@@ -1474,6 +1497,7 @@ domain:wowlink.ru
 domain:wowmoscow.ru
 domain:wstat.ozon.ru
 domain:wsytyz.tts.ru
+domain:wthbuh.icover.ru
 domain:wwgate.ru
 domain:wwokkf.laredoute.ru
 domain:wwpon365.ru
@@ -1481,7 +1505,6 @@ domain:www-banner.chat.ru
 domain:www.ad-words.ru
 domain:www.armolipid.com.ru
 domain:www.be4life.ru
-domain:www.fasder12.ru
 domain:www.iskustvenny-intellekt.ru
 domain:www.mir-stalkera.ru
 domain:www.mojwprb.ru
@@ -1542,6 +1565,7 @@ domain:zlolhl.smart-lab.ru
 domain:zmqdez.ru
 domain:zoda.ru
 domain:zona1.at.ua
+domain:zopbdp.aceronline.ru
 domain:zorkabiz.ru
 domain:zqwe.ru
 domain:zqzkam.zu.ru

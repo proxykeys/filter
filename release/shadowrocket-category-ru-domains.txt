@@ -879,6 +879,8 @@ DOMAIN-SUFFIX,xn--p1acf
 DOMAIN-SUFFIX,xn--p1ai
 DOMAIN-SUFFIX,ya.cc
 DOMAIN-SUFFIX,yadi.sk
+DOMAIN-SUFFIX,yadro.com
+DOMAIN-SUFFIX,yadro.ru:@telemetry
 DOMAIN-SUFFIX,yads.tech:@ads
 DOMAIN-SUFFIX,yandex
 DOMAIN-SUFFIX,yandex-ad.cn:@cn

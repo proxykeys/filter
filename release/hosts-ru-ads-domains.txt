@@ -82,6 +82,8 @@
 ::1 a.resr.ru
 0.0.0.0 a.ria.ru
 ::1 a.ria.ru
+0.0.0.0 a.ridd.ru
+::1 a.ridd.ru
 0.0.0.0 a.rutube.ru
 ::1 a.rutube.ru
 0.0.0.0 a.sdska.ru
@@ -98,6 +100,8 @@
 ::1 aan8bq.ru
 0.0.0.0 abeets.ru
 ::1 abeets.ru
+0.0.0.0 ablbva.ilovemum.ru
+::1 ablbva.ilovemum.ru
 0.0.0.0 abs.firstvds.ru
 ::1 abs.firstvds.ru
 0.0.0.0 abt.s3.yandex.net
@@ -282,6 +286,8 @@
 ::1 adstreamer.ru
 0.0.0.0 adsyst.ru
 ::1 adsyst.ru
+0.0.0.0 adtarget.fcbarcelona.com.ru
+::1 adtarget.fcbarcelona.com.ru
 0.0.0.0 adtec.ru
 ::1 adtec.ru
 0.0.0.0 adtech-digital.ru
@@ -350,6 +356,8 @@
 ::1 airlead.ru
 0.0.0.0 ajlnty.vipavenue.ru
 ::1 ajlnty.vipavenue.ru
+0.0.0.0 ajltal.k-n-d.ru
+::1 ajltal.k-n-d.ru
 0.0.0.0 akabo.ru
 ::1 akabo.ru
 0.0.0.0 alfainternet.su
@@ -474,6 +482,8 @@
 ::1 ask-gps.ru
 0.0.0.0 asttoxa.ru
 ::1 asttoxa.ru
+0.0.0.0 atdxzp.laromat.ru
+::1 atdxzp.laromat.ru
 0.0.0.0 ateveq.street-beat.ru
 ::1 ateveq.street-beat.ru
 0.0.0.0 atomictrivia.ru
@@ -502,6 +512,8 @@
 ::1 aydtkb.pikabu.ru
 0.0.0.0 aztwwe.satom.ru
 ::1 aztwwe.satom.ru
+0.0.0.0 azxaxh.eleven.ru
+::1 azxaxh.eleven.ru
 0.0.0.0 b.1istochnik.ru
 ::1 b.1istochnik.ru
 0.0.0.0 b.ddestiny.ru
@@ -890,6 +902,8 @@
 ::1 dbex-tracker-v2.driveback.ru
 0.0.0.0 dct.mango-office.ru
 ::1 dct.mango-office.ru
+0.0.0.0 ddxfoi.kotofoto.ru
+::1 ddxfoi.kotofoto.ru
 0.0.0.0 debt.shengen.ru
 ::1 debt.shengen.ru
 0.0.0.0 deepads.ru
@@ -932,6 +946,8 @@
 ::1 directrix.ru
 0.0.0.0 disorderstatus.ru
 ::1 disorderstatus.ru
+0.0.0.0 dlpjgh.techport.ru
+::1 dlpjgh.techport.ru
 0.0.0.0 dmp.vihub.ru
 ::1 dmp.vihub.ru
 0.0.0.0 dnrobx.maskshop.ru
@@ -956,6 +972,8 @@
 ::1 dumedia.ru
 0.0.0.0 duyxvw.finntrail.ru
 ::1 duyxvw.finntrail.ru
+0.0.0.0 dvvmvz.tut-prosto.ru
+::1 dvvmvz.tut-prosto.ru
 0.0.0.0 dxizep.liniilubvi.ru
 ::1 dxizep.liniilubvi.ru
 0.0.0.0 e-dot.hut1.ru
@@ -986,6 +1004,8 @@
 ::1 effad.ru
 0.0.0.0 efhcel.erborian.ru
 ::1 efhcel.erborian.ru
+0.0.0.0 efwddc.lifemebel.ru
+::1 efwddc.lifemebel.ru
 0.0.0.0 egg.afisha.ru
 ::1 egg.afisha.ru
 0.0.0.0 egvtnv.spellsmell.ru
@@ -1048,6 +1068,8 @@
 ::1 eventtrace.ru
 0.0.0.0 evroteplo.ru
 ::1 evroteplo.ru
+0.0.0.0 evt.uchi.ru
+::1 evt.uchi.ru
 0.0.0.0 ewfrnd.stockmann.ru
 ::1 ewfrnd.stockmann.ru
 0.0.0.0 exaccess.ru
@@ -1062,6 +1084,8 @@
 ::1 extmaps-api.yandex.net
 0.0.0.0 extrablocks.ru
 ::1 extrablocks.ru
+0.0.0.0 eyreki.part-auto.ru
+::1 eyreki.part-auto.ru
 0.0.0.0 ezstat.ru
 ::1 ezstat.ru
 0.0.0.0 fairlink.ru
@@ -1070,6 +1094,8 @@
 ::1 fast2load.ru
 0.0.0.0 faststart.ru
 ::1 faststart.ru
+0.0.0.0 fbvbyi.abekker.ru
+::1 fbvbyi.abekker.ru
 0.0.0.0 ff.astv.ru
 ::1 ff.astv.ru
 0.0.0.0 fft.delovoemesto.ru
@@ -1350,6 +1376,8 @@
 ::1 iobpzo.m-r-c.ru
 0.0.0.0 ip.up66.ru
 ::1 ip.up66.ru
+0.0.0.0 ipdswg.go-to-sport.ru
+::1 ipdswg.go-to-sport.ru
 0.0.0.0 ipgold.ru
 ::1 ipgold.ru
 0.0.0.0 ipgrabber.ru
@@ -1416,10 +1444,14 @@
 ::1 jwnloc.pharmacosmetica.ru
 0.0.0.0 jxreqj.agentprovocateur.ru
 ::1 jxreqj.agentprovocateur.ru
+0.0.0.0 jznits.igrotime.ru
+::1 jznits.igrotime.ru
 0.0.0.0 k.laredoute.ru
 ::1 k.laredoute.ru
 0.0.0.0 k50.ru
 ::1 k50.ru
+0.0.0.0 kaafri.tehnostudio.ru
+::1 kaafri.tehnostudio.ru
 0.0.0.0 kadam.ru
 ::1 kadam.ru
 0.0.0.0 kapitalrus.ru
@@ -1502,6 +1534,8 @@
 ::1 letysheeps.ru
 0.0.0.0 levelpay.ru
 ::1 levelpay.ru
+0.0.0.0 lflbey.gate31.ru
+::1 lflbey.gate31.ru
 0.0.0.0 lgylib.dg-home.ru
 ::1 lgylib.dg-home.ru
 0.0.0.0 liex.ru
@@ -1674,6 +1708,8 @@
 ::1 metrics.prom.third-party-app.sberdevices.ru
 0.0.0.0 metrics.selectel.ru
 ::1 metrics.selectel.ru
+0.0.0.0 metrics.vetmedin.ru
+::1 metrics.vetmedin.ru
 0.0.0.0 metrics.viqeo.tv
 ::1 metrics.viqeo.tv
 0.0.0.0 metricus.artlebedev.ru
@@ -1788,6 +1824,8 @@
 ::1 newms-shop.su
 0.0.0.0 news.mirtesen.ru
 ::1 news.mirtesen.ru
+0.0.0.0 news.smi2.ru
+::1 news.smi2.ru
 0.0.0.0 newton1.ru
 ::1 newton1.ru
 0.0.0.0 nextel-ringtone.spb.su
@@ -1872,6 +1910,10 @@
 ::1 out.pladform.ru
 0.0.0.0 owebmoney.ru
 ::1 owebmoney.ru
+0.0.0.0 owhvte.alltime.ru
+::1 owhvte.alltime.ru
+0.0.0.0 oxaxks.europlan.ru
+::1 oxaxks.europlan.ru
 0.0.0.0 p.altergeo.ru
 ::1 p.altergeo.ru
 0.0.0.0 p.food.ru
@@ -2076,8 +2118,6 @@
 ::1 rb.sport-express.ru
 0.0.0.0 rb.umspecrek.ru
 ::1 rb.umspecrek.ru
-0.0.0.0 rbig.pcyk.ru
-::1 rbig.pcyk.ru
 0.0.0.0 rbm.tbmods.ru
 ::1 rbm.tbmods.ru
 0.0.0.0 rcmjs.rambler.ru
@@ -2218,6 +2258,8 @@
 ::1 sc.mtv.ru
 0.0.0.0 sc.nickelodeon.ru
 ::1 sc.nickelodeon.ru
+0.0.0.0 sc.paramountcomedy.ru
+::1 sc.paramountcomedy.ru
 0.0.0.0 scafer.ru
 ::1 scafer.ru
 0.0.0.0 sceno.ru
@@ -2362,6 +2404,8 @@
 ::1 ss.samolet.ru
 0.0.0.0 ssc.mtv.ru
 ::1 ssc.mtv.ru
+0.0.0.0 ssc.nickelodeon.ru
+::1 ssc.nickelodeon.ru
 0.0.0.0 ssp.rutube.ru
 ::1 ssp.rutube.ru
 0.0.0.0 st.film.ru
@@ -2844,6 +2888,8 @@
 ::1 voob.ru
 0.0.0.0 vownfp.vodomotorika.ru
 ::1 vownfp.vodomotorika.ru
+0.0.0.0 vsexshop.ru
+::1 vsexshop.ru
 0.0.0.0 vst.sibnet.ru
 ::1 vst.sibnet.ru
 0.0.0.0 vtdoska.ru
@@ -2950,6 +2996,8 @@
 ::1 wstat.ozon.ru
 0.0.0.0 wsytyz.tts.ru
 ::1 wsytyz.tts.ru
+0.0.0.0 wthbuh.icover.ru
+::1 wthbuh.icover.ru
 0.0.0.0 wwgate.ru
 ::1 wwgate.ru
 0.0.0.0 wwokkf.laredoute.ru
@@ -2964,8 +3012,6 @@
 ::1 www.armolipid.com.ru
 0.0.0.0 www.be4life.ru
 ::1 www.be4life.ru
-0.0.0.0 www.fasder12.ru
-::1 www.fasder12.ru
 0.0.0.0 www.iskustvenny-intellekt.ru
 ::1 www.iskustvenny-intellekt.ru
 0.0.0.0 www.mir-stalkera.ru
@@ -3086,6 +3132,8 @@
 ::1 zoda.ru
 0.0.0.0 zona1.at.ua
 ::1 zona1.at.ua
+0.0.0.0 zopbdp.aceronline.ru
+::1 zopbdp.aceronline.ru
 0.0.0.0 zorkabiz.ru
 ::1 zorkabiz.ru
 0.0.0.0 zqwe.ru

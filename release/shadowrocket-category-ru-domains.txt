@@ -404,6 +404,7 @@ DOMAIN-SUFFIX,maritimebank.com
 DOMAIN-SUFFIX,mc.yandex.ru:@ads,@telemetry
 DOMAIN-SUFFIX,mcc250.pub.3gppnetwork.org
 DOMAIN-SUFFIX,mcs.st
+DOMAIN-SUFFIX,mediascope.net
 DOMAIN-SUFFIX,medrocket.me
 DOMAIN-SUFFIX,medsi.com
 DOMAIN-SUFFIX,medsi.pro
@@ -720,6 +721,7 @@ DOMAIN-SUFFIX,tinkoff.ai
 DOMAIN-SUFFIX,tinkoffmobile.com
 DOMAIN-SUFFIX,tips.tips
 DOMAIN-SUFFIX,tiwi.pro
+DOMAIN-SUFFIX,tns-counter.ru:@telemetry
 DOMAIN-SUFFIX,tochka-tech.com
 DOMAIN-SUFFIX,tochka.com
 DOMAIN-SUFFIX,tok.media

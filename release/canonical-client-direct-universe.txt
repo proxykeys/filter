@@ -408,6 +408,7 @@ domain:maritimebank.com
 domain:mc.yandex.ru:@ads,@telemetry
 domain:mcc250.pub.3gppnetwork.org
 domain:mcs.st
+domain:mediascope.net
 domain:medrocket.me
 domain:medsi.com
 domain:medsi.pro
@@ -725,6 +726,7 @@ domain:tinkoff.ai
 domain:tinkoffmobile.com
 domain:tips.tips
 domain:tiwi.pro
+domain:tns-counter.ru:@telemetry
 domain:tochka-tech.com
 domain:tochka.com
 domain:tok.media
